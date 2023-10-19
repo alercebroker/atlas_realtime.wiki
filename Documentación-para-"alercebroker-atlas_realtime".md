@@ -1,5 +1,3 @@
-# Documentación para "alercebroker/atlas_realtime"
-
 Esta guía tiene como objetivo proporcionar información detallada sobre el proyecto, su estructura, y funcionamiento.
 
 ## Menú de Contenidos
